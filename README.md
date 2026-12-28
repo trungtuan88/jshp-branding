@@ -11,18 +11,20 @@ nào, và module nghiệp vụ cũng không phụ thuộc ngược lại.
 
 | Module | Mô tả |
 | --- | --- |
-| [jshp_bot_branding](jshp_bot_branding/README.md) | Đổi tên bot hệ thống và hướng dẫn @mention thành JSHPBot. |
+| [jshp_bot_branding](jshp_bot_branding/README.md) | Đổi tên, ảnh, lời chào của bot hệ thống và favicon sang nhận diện JSHP. |
+| [jshp_web_branding](jshp_web_branding/README.md) | Thay tên và biểu tượng Odoo bằng JSHP ở tab, trang đăng nhập, menu người dùng, ứng dụng cài lên điện thoại, Thảo luận, hộp báo lỗi và email. Cần `web_responsive`. |
 
 Thêm module mới thì thêm một dòng vào bảng này.
 
 ## Cài đặt
 
 Thêm thư mục repo vào `addons_path`, đặt **sau** `odoo/addons` để module ở đây
-kế thừa được module chuẩn:
+kế thừa được module chuẩn. `jshp_web_branding` cần thêm repo `web` của OCA:
 
 ```ini
 [options]
 addons_path = /home/trung-tuan/odoo/19.0/odoo/addons,
+              /home/trung-tuan/odoo/19.0/web,
               /home/trung-tuan/odoo/19.0/jshp-branding,
               /home/trung-tuan/odoo/19.0/seapro-odoo
 ```
