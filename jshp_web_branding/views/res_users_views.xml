@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_users_view_form_apps_menu_preferences" model="ir.ui.view">
+        <field name="name">res.users.view.form.apps.menu.preferences.jshp_web_branding</field>
+        <field name="model">res.users</field>
+        <field name="inherit_id" ref="web_responsive.res_users_view_form_apps_menu_preferences"/>
+        <field name="arch" type="xml">
+            <!-- Found by position: the texts of the table are translated before this view applies. -->
+            <xpath expr="//table/tr[3]/td" position="replace">
+                <td>the standard search tool</td>
+            </xpath>
+        </field>
+    </record>
+</odoo>

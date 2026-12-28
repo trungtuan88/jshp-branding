@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- A function also runs on upgrade, whereas a record could not change the bot: it is noupdate. -->
+    <function model="res.users" name="_apply_jshp_bot_identity"/>
+</odoo>

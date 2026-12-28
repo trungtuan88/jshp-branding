@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="discuss_public_channel_template" name="JSHP Guest Page" inherit_id="mail.discuss_public_channel_template">
+        <xpath expr="//title" position="attributes">
+            <attribute name="t-esc">title or 'JSHP'</attribute>
+        </xpath>
+        <xpath expr="//link[@rel='shortcut icon']" position="attributes">
+            <attribute name="type"/>
+            <attribute name="t-att-href">x_icon or '/jshp_bot_branding/static/img/jshp_logo.png'</attribute>
+        </xpath>
+    </template>
+</odoo>

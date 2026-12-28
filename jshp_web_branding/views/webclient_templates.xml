@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="brand_promotion" name="JSHP Page Footer" inherit_id="web.brand_promotion">
+        <xpath expr="//div[hasclass('o_brand_promotion')]" position="attributes">
+            <attribute name="t-if">False</attribute>
+        </xpath>
+    </template>
+
+    <template id="layout" name="JSHP Tab Title" inherit_id="web.layout">
+        <xpath expr="//title" position="attributes">
+            <attribute name="t-esc">title or 'JSHP'</attribute>
+        </xpath>
+    </template>
+
+    <template id="login_layout" name="JSHP Login Footer" inherit_id="web.login_layout">
+        <xpath expr="//a[starts-with(@href, 'https://www.odoo.com')]" position="replace"/>
+        <xpath expr="//a[@href='/web/database/manager']" position="attributes">
+            <attribute name="class"/>
+        </xpath>
+        <!-- With the database manager closed nothing is left, so the line above the footer goes too. -->
+        <xpath expr="//div[@t-if='not disable_footer']" position="attributes">
+            <attribute name="t-if">not disable_footer and not disable_database_manager</attribute>
+        </xpath>
+    </template>
+
+    <template id="webclient_bootstrap" name="JSHP Apple Icon" inherit_id="web.webclient_bootstrap">
+        <xpath expr="//link[@rel='apple-touch-icon']" position="attributes">
+            <attribute name="href">/jshp_web_branding/static/img/apple_touch_icon.png</attribute>
+        </xpath>
+    </template>
+
+    <template id="webclient_offline" name="JSHP Offline Page" inherit_id="web.webclient_offline">
+        <xpath expr="//div[hasclass('card')]/img" position="attributes">
+            <attribute name="alt">JSHP logo</attribute>
+        </xpath>
+        <xpath expr="//div[hasclass('card')]/p" position="replace">
+            <p>Check your network connection and come back here. The system will load as soon as you're back online.</p>
+        </xpath>
+    </template>
+</odoo>
