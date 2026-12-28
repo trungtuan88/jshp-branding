@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_users_view_form" model="ir.ui.view">
+        <field name="name">res.users.view.form.jshp_bot_branding</field>
+        <field name="model">res.users</field>
+        <field name="inherit_id" ref="mail_bot.res_users_view_form"/>
+        <field name="arch" type="xml">
+            <field name="odoobot_state" position="attributes">
+                <attribute name="string">JSHPBot Status</attribute>
+            </field>
+        </field>
+    </record>
+</odoo>
